@@ -7,6 +7,8 @@ For every image pair the code oversamples both images, finds the best-matching s
 masked Pearson correlation on the GPU, checks it with a forward–backward match, converts it to m/yr, removes
 the common co-registration offset, filters it, and finally stacks all pairs into one median displacement map.
 
+Read the detailed report here: https://up-rs-esp.github.io/KhinSanWai_SlowMovingLandslides/#introduction
+
 ## Files
 
 | file | what it does |
